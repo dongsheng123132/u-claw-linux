@@ -517,3 +517,13 @@ sudo bash /media/*/Ventoy/u-claw-linux/setup-openclaw.sh
 ---
 
 **Made with care by [dongsheng](https://github.com/dongsheng123132)**
+
+<!-- xlink:related -->
+
+## 相关项目
+
+- [U-Claw 虾盘](https://github.com/dongsheng123132/u-claw): 便携 U 盘工作空间，让配置、记忆与会话随身带走。公开源码，持续迭代。
+- [U-PicoClaw 虾盘精灵](https://github.com/dongsheng123132/xiapan-usb): 轻量便携 AI：自带额度与本地缓存，另附离线电脑维护工具（清理、启动项、网络修复）。Windows x64 与 Apple Silicon macOS 同一套包，MIT。
+- [U-DSH 便携版](https://github.com/dongsheng123132/u-dsh-deepseek-harness-portable): 解压即用、免安装的 DeepSeek Harness：Windows 与 macOS 同一支盘，会话与配置跟着文件夹走，不写系统盘；内置设备钱包额度，首次启动不需要自己配 Key。
+
+全部项目见[官网项目索引](https://www.hequbing.com/#p-u-claw-linux)。
