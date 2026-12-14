@@ -4,7 +4,7 @@
 >
 > **Turn any computer into an AI workstation — just boot from USB**
 
-作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com) · 全部开源项目：[hequbing.com/#p-u-claw-linux](https://www.hequbing.com/#p-u-claw-linux)
+作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com) · 全部开源项目：[hequbing.com/#p-u-claw-linux](https://www.hequbing.com/projects/u-claw-linux)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -526,4 +526,3 @@ sudo bash /media/*/Ventoy/u-claw-linux/setup-openclaw.sh
 - [U-PicoClaw 虾盘精灵](https://github.com/dongsheng123132/xiapan-usb): 轻量便携 AI：自带额度与本地缓存，另附离线电脑维护工具（清理、启动项、网络修复）。Windows x64 与 Apple Silicon macOS 同一套包，MIT。
 - [U-DSH 便携版](https://github.com/dongsheng123132/u-dsh-deepseek-harness-portable): 解压即用、免安装的 DeepSeek Harness：Windows 与 macOS 同一支盘，会话与配置跟着文件夹走，不写系统盘；内置设备钱包额度，首次启动不需要自己配 Key。
 
-全部项目见[官网项目索引](https://www.hequbing.com/#p-u-claw-linux)。
